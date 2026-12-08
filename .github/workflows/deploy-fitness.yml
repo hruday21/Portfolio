@@ -1,4 +1,5 @@
 name: Deploy fitness dashboard to GitHub Pages
+# This workflow is the sole publisher for the fitness project site.
 on:
   push:
     branches: [main]
